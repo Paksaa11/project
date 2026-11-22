@@ -98,6 +98,17 @@
     }
 }
 
+@media (max-width: 600px) {
+    .peaks-gallery {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .peaks-gallery img {
+        aspect-ratio: 4 / 5;
+    }
+}
+
 @media (max-width: 500px) {
     .about-hero {
         min-height: 400px;

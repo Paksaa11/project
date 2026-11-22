@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Koda Wild</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/contact.css">
+</head>
+<body>
+    <header>
+        <div class="shipping-bar">
+            <p>Free shipping on orders over $150</p>
+        </div>
+
+        <nav class="navbar navbar-expand-md site-nav">
+            <div class="container-fluid">
+                <a class="navbar-brand logo" href="index.html">koda wild</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-label="Open menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="mainMenu" aria-labelledby="mainMenuLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="mainMenuLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav mx-md-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="shop.html">Shop all</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">About us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+                            </li>
+                            <li class="nav-item d-md-none">
+                                <a class="nav-link" href="login.html">Account</a>
+                            </li>
+                            <li class="nav-item d-md-none">
+                                <a class="nav-link" href="cart.html">Cart (2)</a>
+                            </li>
+                        </ul>
+                        <div class="header-links d-none d-md-flex">
+                            <a href="login.html" class="account" aria-label="Account">
+                                <div class="account-head"></div>
+                                <div class="account-body"></div>
+                            </a>
+                            <a href="cart.html" class="bag" aria-label="Shopping bag">
+                                <div class="bag-handle"></div>
+                                <div class="bag-shape">2</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+
+        <section class="contact-page">
+            <div class="contact-picture">
+                <img src="https://static.wixstatic.com/media/nsplsh_69abea2856ac4a33b4b0a889a7b9190c~mv2.jpg/v1/fill/w_980,h_1470,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/contact.jpg" alt="Mountain landscape">
+            </div>
+            <div class="contact-copy">
+                <h1>Get in Touch</h1>
+                <h2>We are here to help</h2>
+                <p>Reach out to our wilderness equipment experts for personalized guidance</p>
+                <form class="contact-form" action="contact.html">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="contact-email">Email *</label>
+                    <input type="email" id="contact-email" name="email" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+                    <button type="submit" class="button black-button">Send message</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="signup">
+            <h2>Join The Expedition</h2>
+            <form class="signup-form" action="contact.html">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="newsletter-email" placeholder="Your email address" required>
+                <label class="check" for="agree">
+                    <input type="checkbox" id="agree" required>
+                    Yes, subscribe me to your newsletter. *
+                </label>
+                <button type="submit" class="button black-button">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-part">
+            <h2>Contact</h2>
+            <p>500 Terry Francine Street,<br>San Francisco, CA 94158</p>
+            <p>123-456-7890</p>
+            <p>info@mysite.com</p>
+        </div>
+        <div class="footer-part">
+            <h2>Shop</h2>
+            <a href="shop.html">Camping Essentials</a>
+            <a href="shop.html">Sleep Systems</a>
+            <a href="shop.html">Personal Gear</a>
+            <a href="shop.html">Accessories</a>
+        </div>
+        <div class="footer-part">
+            <h2>Care</h2>
+            <a href="contact.html">Contact</a>
+            <a href="about.html#faq">FAQ</a>
+            <a href="#">Shipping Policy</a>
+            <a href="#">Refund Policy</a>
+        </div>
+        <div class="footer-part">
+            <h2>Information</h2>
+            <a href="#">Terms &amp; Conditions</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="#">Accessibility Statement</a>
+        </div>
+        <p class="copyright">&copy; 2026 by Koda Wild</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

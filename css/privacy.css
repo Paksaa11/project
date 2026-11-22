@@ -1,0 +1,49 @@
+.policy {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 80px 22px 100px;
+}
+
+.policy h1 {
+    margin: 0 0 40px;
+    font-size: 56px;
+}
+
+.policy h2 {
+    margin: 44px 0 16px;
+    font-size: 30px;
+}
+
+.policy p {
+    margin: 0 0 18px;
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+@media (max-width: 800px) {
+    .policy {
+        padding: 60px 6% 80px;
+    }
+
+    .policy h1 {
+        font-size: 44px;
+    }
+}
+
+@media (max-width: 500px) {
+    .policy {
+        padding: 45px 20px 60px;
+    }
+
+    .policy h1 {
+        font-size: 36px;
+    }
+
+    .policy h2 {
+        font-size: 25px;
+    }
+
+    .policy p {
+        font-size: 16px;
+    }
+}

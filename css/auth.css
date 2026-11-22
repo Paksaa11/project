@@ -94,3 +94,13 @@
         gap: 16px;
     }
 }
+
+.auth-links a:active {
+    color: #77756f;
+}
+
+@media (hover: hover) {
+    .auth-links a:hover {
+        color: #77756f;
+    }
+}

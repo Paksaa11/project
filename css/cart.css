@@ -189,3 +189,15 @@
         padding: 24px 20px;
     }
 }
+
+.remove:active,
+.continue:active {
+    color: #77756f;
+}
+
+@media (hover: hover) {
+    .remove:hover,
+    .continue:hover {
+        color: #77756f;
+    }
+}

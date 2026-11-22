@@ -46,9 +46,9 @@
     border-radius: 30px;
     font-size: 15px;
     text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
 }
 
-.filter:hover,
 .filter.active {
     background: #171715;
     color: white;
@@ -69,13 +69,15 @@
     }
 }
 
+@media (max-width: 600px) {
+    .shop .product-list {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width: 500px) {
     .shop .product-list {
         gap: 16px;
-    }
-
-    .shop .product-list {
-        grid-template-columns: repeat(2, 1fr);
     }
 
     .page-banner {
@@ -97,5 +99,17 @@
 
     .shop {
         padding: 40px 18px 70px;
+    }
+}
+
+.filter:active {
+    background: #171715;
+    color: white;
+}
+
+@media (hover: hover) {
+    .filter:hover {
+        background: #171715;
+        color: white;
     }
 }
