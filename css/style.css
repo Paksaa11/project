@@ -1,3 +1,24 @@
+@font-face {
+    font-family: "Playfair Display";
+    src: url("../fonts/PlayfairDisplay.ttf") format("truetype");
+    font-weight: 400 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("../fonts/Lato-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("../fonts/Lato-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -6,7 +27,7 @@ body {
     margin: 0;
     background: #fbfaf7;
     color: #171715;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Lato", Arial, Helvetica, sans-serif;
     line-height: 1.5;
 }
 
@@ -21,7 +42,7 @@ a {
 h1,
 h2,
 h3 {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
     font-weight: 400;
     line-height: 1.15;
 }
@@ -91,7 +112,7 @@ h3 {
 }
 
 .site-nav .offcanvas-title {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
     font-size: 26px;
 }
 
@@ -244,7 +265,7 @@ h3 {
 
 .product h3 {
     margin: 0 0 8px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Lato", Arial, Helvetica, sans-serif;
     font-size: 17px;
 }
 
@@ -306,7 +327,7 @@ h3 {
 
 .footer-part h2 {
     margin: 0 0 20px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Lato", Arial, Helvetica, sans-serif;
     font-size: 18px;
 }
 
